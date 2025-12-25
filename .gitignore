@@ -1,0 +1,11 @@
+# Database configuration (IMPORTANT: keeps your passwords off GitHub)
+config.php
+db_connect.php
+connection.php
+.env
+
+# System & temporary files
+.DS_Store
+Thumbs.db
+node_modules/
+vendor/
